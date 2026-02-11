@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños Papá!</title>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --oro: #d4af37;
+            --oscuro: #1a1a1a;
+            --texto: #f4f4f4;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--oscuro);
+            color: var(--texto);
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle, #333 0%, #1a1a1a 100%);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: var(--oro);
+            margin-bottom: 10px;
+            animation: aparecer 2s ease-out;
+        }
+
+        .mensaje-principal {
+            font-size: 1.5rem;
+            opacity: 0.8;
+        }
+
+        .btn-sorpresa {
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            background-color: var(--oro);
+            border: none;
+            color: var(--oscuro);
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 50px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-sorpresa:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px var(--oro);
+        }
+
+        .seccion {
+            padding: 80px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .grid-recuerdos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .tarjeta {
+            background: #2a2a2a;
+            padding: 20px;
+            border-radius: 15px;
+            border-bottom: 4px solid var(--oro);
+            transition: 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-10px);
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        #contador {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--oro);
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="titulo">¡Feliz Cumpleaños, Papá!</h1>
+        <p class="mensaje-principal">El mejor guía, amigo y ejemplo.</p>
+        <div id="contador">Cargando alegría...</div>
+        <button class="btn-sorpresa" onclick="lanzarConfetti()">¡Presiona aquí!</button>
+    </header>
+
+    <section class="seccion">
+        <h2>¿Por qué eres el mejor?</h2>
+        <div class="grid-recuerdos">
+            <div class="tarjeta">
+                <h3>🏆 Tu Sabiduría</h3>
+                <p>Gracias por cada consejo y por enseñarme que con esfuerzo todo se logra.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>❤️ Tu Apoyo</h3>
+                <p>Incondicional en cada paso, siempre presente cuando más te necesito.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>🔥 Tu Ejemplo</h3>
+                <p>Tu integridad y trabajo duro son mi mayor inspiración día a día.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion" style="background-color: #222;">
+        <h2>Un mensaje especial</h2>
+        <p style="line-height: 1.8; font-style: italic;">
+            "Papá, en este día tan especial quiero recordarte cuánto te admiro. No solo por lo que haces, sino por quién eres. Que este nuevo año de vida esté lleno de
+
